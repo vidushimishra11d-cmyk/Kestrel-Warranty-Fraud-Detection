@@ -47,7 +47,7 @@ Kestrel-Warranty-Fraud-Detection/
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/vidushimishra11d-cmyk/Kestrel-Warranty-Fraud-Detection.git
 cd Kestrel-Warranty-Fraud-Detection
 ```
 
