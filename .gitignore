@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+data/
+.env
+src/api_original_backup.py
+tests/test_api_original_backup.bak
